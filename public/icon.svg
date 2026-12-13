@@ -1,0 +1,38 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="app-grad" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="0.5" stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <radialGradient id="app-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop stop-color="#22D3EE" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#0B1220"/>
+  <circle cx="256" cy="256" r="240" fill="url(#app-glow)"/>
+  <circle cx="256" cy="256" r="176" stroke="url(#app-grad)" stroke-width="2" stroke-dasharray="6 8" opacity="0.4"/>
+  <circle cx="256" cy="256" r="120" stroke="url(#app-grad)" stroke-width="1.5" opacity="0.5"/>
+  <g stroke="url(#app-grad)" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M256 112 L384 184 L384 328 L256 400 L128 328 L128 184 Z"/>
+  </g>
+  <g fill="url(#app-grad)">
+    <circle cx="256" cy="112" r="12"/>
+    <circle cx="384" cy="184" r="12"/>
+    <circle cx="384" cy="328" r="12"/>
+    <circle cx="256" cy="400" r="12"/>
+    <circle cx="128" cy="328" r="12"/>
+    <circle cx="128" cy="184" r="12"/>
+    <circle cx="256" cy="256" r="18"/>
+  </g>
+  <g stroke="url(#app-grad)" stroke-width="3" opacity="0.8">
+    <line x1="256" y1="256" x2="256" y2="112"/>
+    <line x1="256" y1="256" x2="384" y2="184"/>
+    <line x1="256" y1="256" x2="384" y2="328"/>
+    <line x1="256" y1="256" x2="256" y2="400"/>
+    <line x1="256" y1="256" x2="128" y2="328"/>
+    <line x1="256" y1="256" x2="128" y2="184"/>
+  </g>
+  <path d="M232 246 L256 218 L280 246 L272 246 L272 296 L240 296 L240 246 Z" fill="#FFFFFF" opacity="0.95"/>
+</svg>
