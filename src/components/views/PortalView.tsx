@@ -1529,7 +1529,7 @@ function SupportView() {
   };
 
   const faqs = [
-    { q: "How do I connect a production folder?", a: "Navigate to Datasets, enter your folder path (e.g. C:\\Production\\Data\\) and click Scan. Patapo AI will detect files, clean data and build dashboards automatically." },
+    { q: "How do I connect a production folder?", a: "Navigate to Datasets, enter your folder path (e.g. /home/user/production-data) and click Scan. Patapo AI will detect files, clean data and build dashboards automatically." },
     { q: "Can I export reports to PDF?", a: "Yes. Go to Reports and click Generate, then choose PDF format. Executive summaries, OEE reports and weekly reports are all available." },
     { q: "How does the AI assistant work?", a: "The AI assistant uses your production data to answer natural-language questions, generate summaries and recommend improvements. Click the sparkle icon in the bottom-right corner." },
     { q: "Is my data secure?", a: "Yes. We use encrypted credentials, 2FA, session timeouts, role-based access, audit logging and full GDPR compliance. Passwords must be rotated every 365 days." },

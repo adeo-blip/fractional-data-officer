@@ -10,9 +10,9 @@ export function HomePage() {
   return (
     <>
       <Hero />
+      <HowItWorks />
       <TrustedBy />
       <Services />
-      <HowItWorks />
       <AIFeatures />
       <DashboardPreview />
       <Statistics />
